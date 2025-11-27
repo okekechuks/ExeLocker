@@ -1,0 +1,2 @@
+c:\Users\chuka\ExeLocker\bin\Release\net10.0-windows\win-x64\publish\ExeLocker.pdb
+c:\Users\chuka\ExeLocker\bin\Release\net10.0-windows\win-x64\publish\ExeLocker.exe

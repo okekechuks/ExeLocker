@@ -1,0 +1,14 @@
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ExeLocker.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ExeLocker.AssemblyInfoInputs.cache
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ExeLocker.AssemblyInfo.cs
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ExeLocker.csproj.CoreCompileInputs.cache
+c:\Users\chuka\ExeLocker\bin\Debug\net10.0-windows\ExeLocker.exe
+c:\Users\chuka\ExeLocker\bin\Debug\net10.0-windows\ExeLocker.deps.json
+c:\Users\chuka\ExeLocker\bin\Debug\net10.0-windows\ExeLocker.runtimeconfig.json
+c:\Users\chuka\ExeLocker\bin\Debug\net10.0-windows\ExeLocker.dll
+c:\Users\chuka\ExeLocker\bin\Debug\net10.0-windows\ExeLocker.pdb
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ExeLocker.dll
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\refint\ExeLocker.dll
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ExeLocker.pdb
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ExeLocker.genruntimeconfig.cache
+c:\Users\chuka\ExeLocker\obj\Debug\net10.0-windows\ref\ExeLocker.dll
